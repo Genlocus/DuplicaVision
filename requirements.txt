@@ -1,0 +1,8 @@
+ultralytics==8.1.30
+opencv-python==4.9.0.80
+moviepy==1.0.3
+numpy==1.26.4
+pillow==10.2.0
+tqdm==4.66.2
+imageio==2.34.0
+imageio-ffmpeg==0.4.9
